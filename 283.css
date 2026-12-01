@@ -539,3 +539,364 @@ footer h3 {
         font-size: 32px;
     }
 }
+
+.about {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle, #39c6c320 2px, transparent 2px),
+        var(--cream);
+    background-size: 24px 24px;
+}
+
+.about::before {
+    content: "✳";
+    position: absolute;
+    top: 25px;
+    left: 4%;
+    font-size: 65px;
+    color: var(--coral);
+    opacity: .65;
+    transform: rotate(-15deg);
+    pointer-events: none;
+}
+
+.about::after {
+    content: "+ + +";
+    position: absolute;
+    right: 5%;
+    bottom: 20px;
+    font-family: monospace;
+    font-size: 24px;
+    font-weight: 900;
+    letter-spacing: 8px;
+    color: var(--turquoise);
+    pointer-events: none;
+}
+
+.about .section-heading .eyebrow {
+    display: inline-block;
+    background: var(--yellow);
+    color: var(--navy);
+    padding: 7px 16px;
+    border: 2px solid var(--navy);
+    box-shadow: 4px 4px 0 var(--navy);
+    transform: rotate(-2deg);
+}
+
+.about .section-heading h2 {
+    display: inline-block;
+    position: relative;
+}
+
+.about .section-heading h2::after {
+    content: "";
+    display: block;
+    height: 6px;
+    width: 75%;
+    margin: 5px auto 0;
+    background: var(--coral);
+    border-radius: 10px;
+    transform: rotate(-2deg);
+}
+
+.about .info-box {
+    position: relative;
+    border: 2px solid var(--navy);
+    border-radius: 4px;
+    box-shadow: 6px 6px 0 var(--navy);
+    transition: transform .2s ease, box-shadow .2s ease;
+    overflow: hidden;
+}
+
+.about .info-box:nth-child(1) {
+    border-top: 7px solid var(--turquoise);
+}
+
+.about .info-box:nth-child(2) {
+    border-top: 7px solid var(--coral);
+}
+
+.about .info-box:nth-child(3) {
+    border-top: 7px solid var(--yellow);
+}
+
+.about .info-box:nth-child(4) {
+    border-top: 7px solid var(--turquoise);
+}
+
+.about .info-box:hover {
+    transform: translate(-3px, -5px);
+    box-shadow: 10px 10px 0 var(--navy);
+}
+
+.about .info-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 65px;
+    height: 65px;
+    background: var(--cream);
+    border: 2px dashed var(--navy);
+    border-radius: 12px;
+    margin-bottom: 8px;
+}
+
+.about .info-box h3 {
+    font-size: 20px;
+}
+
+.activities {
+    position: relative;
+    overflow: hidden;
+    background: #fffdf7;
+}
+
+.activities .section-heading::after {
+    content: "★  PRESS START  ★";
+    display: table;
+    margin: 22px auto 0;
+    padding: 7px 18px;
+    background: var(--navy);
+    color: var(--yellow);
+    font-family: monospace;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    box-shadow: 4px 4px 0 var(--coral);
+}
+
+.activities .section-heading .eyebrow {
+    display: inline-block;
+    background: var(--turquoise);
+    color: var(--navy);
+    padding: 7px 15px;
+    border: 2px solid var(--navy);
+    box-shadow: 4px 4px 0 var(--navy);
+    transform: rotate(2deg);
+}
+
+.activity-card {
+    position: relative;
+    border: 2px solid var(--navy);
+    border-radius: 5px;
+    box-shadow: 7px 7px 0 var(--navy);
+    overflow: hidden;
+    transition: transform .25s ease,
+                box-shadow .25s ease;
+}
+
+.activity-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 9px;
+    background: var(--turquoise);
+}
+
+.activity-card.scratch {
+    background: #e2f7f5;
+}
+
+.activity-card.scratch::before {
+    background: var(--turquoise);
+}
+
+.activity-card.twine {
+    background: #fff0e9;
+}
+
+.activity-card.twine::before {
+    background: var(--coral);
+}
+
+.activity-card.ai {
+    background: #fff5d9;
+}
+
+.activity-card.ai::before {
+    background: var(--yellow);
+}
+
+.activity-card:hover {
+    transform: translate(-4px, -6px);
+    box-shadow: 11px 11px 0 var(--navy);
+}
+
+.activity-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 75px;
+    height: 75px;
+    background: white;
+    border: 2px dashed var(--navy);
+    border-radius: 12px;
+    margin-top: 8px;
+    font-size: 38px;
+    transition: transform .25s ease;
+}
+
+.activity-card:hover .activity-icon {
+    transform: rotate(-8deg) scale(1.08);
+}
+
+.activity-card h3 {
+    margin-top: 12px;
+}
+
+.activity-card a {
+    display: inline-block;
+    padding: 9px 14px;
+    background: var(--navy);
+    color: white;
+    border: 2px solid var(--navy);
+    text-decoration: none;
+    box-shadow: 3px 3px 0 var(--coral);
+    transition: .2s ease;
+}
+
+.activity-card a:hover {
+    background: var(--coral);
+    color: var(--navy);
+    transform: translate(-2px, -2px);
+    box-shadow: 5px 5px 0 var(--navy);
+}
+
+.activity-card .coming-soon {
+    display: inline-block;
+    padding: 8px 12px;
+    background: var(--yellow);
+    border: 2px dashed var(--navy);
+    color: var(--navy);
+    margin-top: 5px;
+}
+
+/* Timeline */
+
+.schedule {
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle, #f47b6325 2px, transparent 2px),
+        var(--cream);
+    background-size: 25px 25px;
+}
+
+.schedule .section-heading .eyebrow {
+    display: inline-block;
+    background: var(--coral);
+    color: var(--navy);
+    padding: 7px 15px;
+    border: 2px solid var(--navy);
+    box-shadow: 4px 4px 0 var(--navy);
+    transform: rotate(-2deg);
+}
+
+.schedule .timeline {
+    position: relative;
+    padding: 10px 0;
+}
+
+.schedule .week {
+    position: relative;
+    border: 2px solid var(--navy);
+    border-radius: 5px;
+    box-shadow: 6px 6px 0 var(--navy);
+    margin-bottom: 24px;
+    padding: 25px;
+    transition: transform .2s ease,
+                box-shadow .2s ease;
+}
+
+.schedule .week:nth-child(odd) {
+    background: #e2f7f5;
+}
+
+.schedule .week:nth-child(even) {
+    background: #fff0e9;
+}
+
+.schedule .week:hover {
+    transform: translate(4px, -3px);
+    box-shadow: 9px 9px 0 var(--navy);
+}
+
+.schedule .week-number {
+    position: relative;
+    flex-shrink: 0;
+    min-width: 62px;
+    height: 62px;
+    border-radius: 4px;
+    background: var(--yellow);
+    color: var(--navy);
+    border: 2px solid var(--navy);
+    box-shadow: 4px 4px 0 var(--navy);
+    font-family: monospace;
+    font-weight: 900;
+    font-size: 21px;
+}
+
+.schedule .week > div:last-child::before {
+    content: "LEVEL UNLOCKED";
+    display: block;
+    font-family: monospace;
+    font-size: 10px;
+    font-weight: 900;
+    letter-spacing: 2px;
+    color: var(--coral);
+    margin-bottom: 5px;
+}
+
+.schedule .week h3 {
+    font-size: 20px;
+}
+
+.schedule .week p {
+    color: #536779;
+}
+
+/* media query update */
+@media (max-width: 800px) {
+    .about::before {
+        font-size: 40px;
+    }
+
+    .about::after {
+        font-size: 17px;
+    }
+
+    .activity-card {
+        min-height: 280px;
+    }
+}
+
+@media (max-width: 480px) {
+    .schedule .week {
+        padding: 17px;
+    }
+
+    .schedule .week-number {
+        min-width: 45px;
+        height: 45px;
+        font-size: 16px;
+    }
+
+    .activities .section-heading::after {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+}
+
+/* motion stuff */
+@media (prefers-reduced-motion: reduce) {
+    .about .info-box,
+    .activity-card,
+    .activity-icon,
+    .activity-card a,
+    .schedule .week {
+        transition: none;
+    }
+}
